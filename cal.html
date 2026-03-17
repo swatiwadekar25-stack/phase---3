@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="cal.css">
+</head>
+<body>
+
+    <div class="card">   
+    <div class="container">
+
+    <span  id="backArrow" class="arrow">←</span>
+
+        <h1>  Tip  Calculator 💰 </h1>
+
+        <label for="billAmount">💲Bill Amount:</label>
+        <input type="number" id="billAmount" placeholder="Enter your bill amount">
+
+        <label for="tipPercent"> % Tip Percent:</label>
+        <input type="number" id="tipPercent" placeholder="Enter your tip Percentage">
+
+        <label for="person"> 👤 Person:</label>
+        <input type="number" id="person" placeholder="Enter person">
+
+        <div>
+            <button id="totalAmount" onclick="calculate()"><b>Total Amount</b></button>
+            <button id="reset" onclick="reset()"><b>Reset</b></button>
+        </div>
+
+    <div id="result"></div>
+
+      
+    </div>
+    </div>
+    
+
+
+     <script src="cal.js"></script> 
+
+    
+</body>
+</html>
